@@ -225,6 +225,7 @@
     },
     "show_printer_switcher": false
   },
+  "sounds_enabled": true,
   "telemetry_enabled": false,
   "theme": {
     "preset": 0
