@@ -342,6 +342,14 @@
                   "id": "job_queue",
                   "row": -1,
                   "rowspan": 4
+                },
+                {
+                  "col": 0,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "control_buttons",
+                  "row": 0,
+                  "rowspan": 2
                 }
               ]
             }
