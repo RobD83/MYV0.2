@@ -1,5 +1,18 @@
 {
   "active_printer_id": "default",
+  "color_recents": {
+    "filament": [
+      "#636363",
+      "#1A1A1A",
+      "#FFFFFF",
+      "#7F7F7F",
+      "#E53935",
+      "#FF9800",
+      "#FFEB3B",
+      "#43A047",
+      "#1E88E5"
+    ]
+  },
   "config_version": 35,
   "dark_mode": true,
   "display": {
