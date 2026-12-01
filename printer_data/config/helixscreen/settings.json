@@ -76,6 +76,9 @@
         "hotend": "heater_fan hotend_fan",
         "part": "fan"
       },
+      "filament": {
+        "auto_cooldown": false
+      },
       "filament_sensors": {
         "master_enabled": true,
         "sensors": [
