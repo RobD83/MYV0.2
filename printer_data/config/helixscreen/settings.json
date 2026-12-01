@@ -332,8 +332,8 @@
                   "colspan": 3,
                   "enabled": true,
                   "id": "speed_flow",
-                  "row": 4,
-                  "rowspan": 3
+                  "row": 5,
+                  "rowspan": 2
                 },
                 {
                   "col": -1,
