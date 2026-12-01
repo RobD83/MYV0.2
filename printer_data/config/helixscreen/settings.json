@@ -333,8 +333,8 @@
               "id": "page_1",
               "widgets": [
                 {
-                  "col": 6,
-                  "colspan": 4,
+                  "col": 3,
+                  "colspan": 7,
                   "enabled": true,
                   "id": "clog_detection",
                   "row": 5,
