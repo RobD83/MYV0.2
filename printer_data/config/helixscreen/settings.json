@@ -341,11 +341,11 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 3,
+                  "col": 7,
                   "colspan": 3,
                   "enabled": true,
                   "id": "speed_flow",
-                  "row": 5,
+                  "row": 3,
                   "rowspan": 2
                 },
                 {
