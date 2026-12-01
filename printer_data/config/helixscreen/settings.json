@@ -105,7 +105,7 @@
             "temperature_sensor mcu_temp",
             "temperature_fan raspberry_pi"
           ],
-          "timestamp": "2026-12-01T01:23:40Z"
+          "timestamp": "2026-12-01T01:28:47Z"
         },
         "optional": []
       },
@@ -113,6 +113,7 @@
         "bed": "heater_bed",
         "hotend": "extruder"
       },
+      "hostname": "Voron",
       "leds": {
         "auto_paired_bases": [
           "SET_LOGO_LEDS",
