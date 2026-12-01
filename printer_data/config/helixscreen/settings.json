@@ -365,11 +365,11 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 7,
+                  "col": -1,
                   "colspan": 2,
-                  "enabled": true,
+                  "enabled": false,
                   "id": "macros",
-                  "row": 1,
+                  "row": -1,
                   "rowspan": 3
                 },
                 {
