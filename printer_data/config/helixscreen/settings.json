@@ -364,8 +364,8 @@
                   "colspan": 4,
                   "enabled": true,
                   "id": "host_health",
-                  "row": 2,
-                  "rowspan": 2
+                  "row": 0,
+                  "rowspan": 4
                 }
               ]
             }
