@@ -379,6 +379,14 @@
                   "id": "host_health",
                   "row": 0,
                   "rowspan": 4
+                },
+                {
+                  "col": 6,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "z_offset",
+                  "row": 0,
+                  "rowspan": 3
                 }
               ]
             }
