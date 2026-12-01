@@ -333,11 +333,11 @@
               "id": "page_1",
               "widgets": [
                 {
-                  "col": 3,
-                  "colspan": 7,
+                  "col": 0,
+                  "colspan": 5,
                   "enabled": true,
                   "id": "clog_detection",
-                  "row": 5,
+                  "row": 4,
                   "rowspan": 2
                 },
                 {
