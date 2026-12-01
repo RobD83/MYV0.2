@@ -231,7 +231,7 @@
           },
           "grid": "10x8",
           "main_page_index": 0,
-          "next_page_id": 1,
+          "next_page_id": 2,
           "pages": [
             {
               "id": "main",
@@ -315,6 +315,19 @@
                   "rowspan": 2
                 }
               ]
+            },
+            {
+              "id": "page_1",
+              "widgets": [
+                {
+                  "col": 6,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "clog_detection",
+                  "row": 5,
+                  "rowspan": 2
+                }
+              ]
             }
           ]
         }
@@ -322,6 +335,7 @@
       "printer_name": "Voron 0.2-1596575325 part 6 RELOADED(again)",
       "temp_sensors": {
         "bed": "heater_bed",
+        "chamber": "temperature_sensor chamber",
         "hotend": "extruder"
       },
       "type": "Voron 0.2",
@@ -333,6 +347,10 @@
   "telemetry_enabled": false,
   "theme": {
     "preset": 0
+  },
+  "tour": {
+    "completed": true,
+    "last_seen_version": 2
   },
   "wizard_completed": true
 }
