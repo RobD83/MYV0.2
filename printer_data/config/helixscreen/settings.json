@@ -334,6 +334,14 @@
                   "id": "speed_flow",
                   "row": 0,
                   "rowspan": 3
+                },
+                {
+                  "col": 6,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "job_queue",
+                  "row": 0,
+                  "rowspan": 4
                 }
               ]
             }
