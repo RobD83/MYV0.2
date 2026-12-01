@@ -97,7 +97,14 @@
         ]
       },
       "hardware": {
-        "expected": [],
+        "expected": [
+          "heater_bed",
+          "extruder",
+          "fan",
+          "heater_fan hotend_fan",
+          "neopixel stix",
+          "filament_switch_sensor filament_switch"
+        ],
         "last_snapshot": {
           "fans": [
             "fan_generic Nevermore",
@@ -125,7 +132,7 @@
             "temperature_sensor mcu_temp",
             "temperature_fan raspberry_pi"
           ],
-          "timestamp": "2026-12-01T01:28:47Z"
+          "timestamp": "2026-12-01T01:39:04Z"
         },
         "optional": []
       },
@@ -157,7 +164,7 @@
         "last_color": "#FFFFFF",
         "last_white": 0.0,
         "led_on_at_start": false,
-        "light_button_pending": "neopixel stix",
+        "light_button_pending": null,
         "macro_devices": [
           {
             "name": "Set Logo LEDs",
@@ -216,12 +223,109 @@
         "turbo_inner": 10.0,
         "turbo_outer": 50.0
       },
+      "panel_widgets": {
+        "home": {
+          "default": {
+            "hash": "851fa1926c41c46f",
+            "signature": "tiny|10|8|tiny||ams_is_tool_changer=0,ams_slot_count=0,filament_sensor_count=2,led_controllable=1|table=1"
+          },
+          "grid": "10x8",
+          "main_page_index": 0,
+          "next_page_id": 1,
+          "pages": [
+            {
+              "id": "main",
+              "widgets": [
+                {
+                  "col": 0,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "printer_image",
+                  "row": 0,
+                  "rowspan": 4
+                },
+                {
+                  "col": 4,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "temperature",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 4,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "fan_stack",
+                  "row": 2,
+                  "rowspan": 2
+                },
+                {
+                  "col": 8,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "notifications",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 0,
+                  "colspan": 10,
+                  "config": {
+                    "layout_style": "detailed"
+                  },
+                  "enabled": true,
+                  "id": "print_status",
+                  "row": 4,
+                  "rowspan": 4
+                },
+                {
+                  "col": 6,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "filament",
+                  "row": 2,
+                  "rowspan": 2
+                },
+                {
+                  "col": 8,
+                  "colspan": 2,
+                  "config": {
+                    "led": "neopixel stix"
+                  },
+                  "enabled": true,
+                  "id": "led",
+                  "row": 2,
+                  "rowspan": 2
+                },
+                {
+                  "col": -1,
+                  "colspan": 8,
+                  "enabled": false,
+                  "id": "tips",
+                  "row": -1,
+                  "rowspan": 4
+                },
+                {
+                  "col": 6,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "bed_temperature",
+                  "row": 0,
+                  "rowspan": 2
+                }
+              ]
+            }
+          ]
+        }
+      },
       "printer_name": "Voron 0.2-1596575325 part 6 RELOADED(again)",
       "temp_sensors": {
         "bed": "heater_bed",
         "hotend": "extruder"
       },
-      "type": "Voron 0.2"
+      "type": "Voron 0.2",
+      "wizard_completed": true
     },
     "show_printer_switcher": false
   },
@@ -229,5 +333,6 @@
   "telemetry_enabled": false,
   "theme": {
     "preset": 0
-  }
+  },
+  "wizard_completed": true
 }
