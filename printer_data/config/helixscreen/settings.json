@@ -18,26 +18,29 @@
   "input": {
     "calibration": {
       "a": 1.0,
-      "b": 0.0,
-      "c": 0.0,
-      "d": 0.0,
+      "b": 0.005413461476564407,
+      "c": 0.072325199842453,
+      "d": 0.02636830136179924,
       "e": 1.0,
-      "f": 0.0,
-      "valid": false
+      "f": 0.6179459095001221,
+      "rotation": 0,
+      "valid": true
     },
     "long_press_time": 500,
     "scroll_limit": 10,
     "scroll_throw": 25,
     "touch_device": "",
     "touch_range": {
-      "max_x": 0,
-      "max_y": 0,
-      "min_x": 0,
-      "min_y": 0,
+      "max_x": 4013,
+      "max_y": 3938,
+      "min_x": 187,
+      "min_y": 158,
+      "rotation": 0,
       "swap_axes": false,
-      "valid": false
+      "valid": true
     }
   },
+  "language": "en",
   "log_path": "/tmp/helixscreen.log",
   "motion": {
     "jog_mode": 1
