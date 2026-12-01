@@ -350,6 +350,14 @@
                   "id": "control_buttons",
                   "row": -1,
                   "rowspan": 2
+                },
+                {
+                  "col": 6,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "macros",
+                  "row": 1,
+                  "rowspan": 2
                 }
               ]
             }
