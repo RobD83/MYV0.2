@@ -344,11 +344,11 @@
                   "rowspan": 4
                 },
                 {
-                  "col": 0,
+                  "col": -1,
                   "colspan": 4,
-                  "enabled": true,
+                  "enabled": false,
                   "id": "control_buttons",
-                  "row": 0,
+                  "row": -1,
                   "rowspan": 2
                 }
               ]
