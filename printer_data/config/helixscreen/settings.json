@@ -333,7 +333,7 @@
                   "enabled": true,
                   "id": "speed_flow",
                   "row": 4,
-                  "rowspan": 2
+                  "rowspan": 3
                 },
                 {
                   "col": -1,
