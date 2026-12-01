@@ -336,11 +336,11 @@
                   "rowspan": 3
                 },
                 {
-                  "col": 6,
+                  "col": -1,
                   "colspan": 4,
-                  "enabled": true,
+                  "enabled": false,
                   "id": "job_queue",
-                  "row": 0,
+                  "row": -1,
                   "rowspan": 4
                 }
               ]
