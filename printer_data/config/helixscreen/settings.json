@@ -71,7 +71,7 @@
       },
       "extra_sensors": {},
       "fans": {
-        "chamber": "",
+        "chamber": "fan_generic bed_fan",
         "exhaust": "",
         "hotend": "heater_fan hotend_fan",
         "part": "fan"
