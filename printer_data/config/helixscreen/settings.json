@@ -39,8 +39,14 @@
     }
   },
   "log_path": "/tmp/helixscreen.log",
+  "motion": {
+    "jog_mode": 1
+  },
   "printers": {
     "default": {
+      "bed_occupancy": {
+        "last_occupied": "{\"filename\":\"pin_long_female_axle_ASA_2h20m.gcode\",\"job_id\":\"000B32\",\"object_height\":24.2,\"start_time\":1795976706.724006}"
+      },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
         "load_filament": {
@@ -69,7 +75,35 @@
       },
       "hardware": {
         "expected": [],
-        "last_snapshot": {},
+        "last_snapshot": {
+          "fans": [
+            "fan_generic Nevermore",
+            "fan",
+            "heater_fan hotend_fan",
+            "fan_generic bed_fan",
+            "controller_fan MCU_fan",
+            "temperature_fan raspberry_pi"
+          ],
+          "filament_sensors": [
+            "filament_switch_sensor filament_switch",
+            "filament_motion_sensor filament_motion"
+          ],
+          "heaters": [
+            "heater_bed",
+            "extruder"
+          ],
+          "leds": [
+            "neopixel Dragonburner",
+            "neopixel stix"
+          ],
+          "sensors": [
+            "temperature_sensor EBBCan",
+            "temperature_sensor chamber",
+            "temperature_sensor mcu_temp",
+            "temperature_fan raspberry_pi"
+          ],
+          "timestamp": "2026-12-01T01:23:40Z"
+        },
         "optional": []
       },
       "heaters": {
@@ -77,8 +111,64 @@
         "hotend": "extruder"
       },
       "leds": {
+        "auto_paired_bases": [
+          "SET_LOGO_LEDS",
+          "SET_NOZZLE_LEDS"
+        ],
+        "color_presets": [
+          "#FF4444",
+          "#FF6B35",
+          "#66BB6A",
+          "#00BCD4",
+          "#2962FF",
+          "#9C27B0",
+          "#FF4081"
+        ],
+        "last_brightness": 100,
+        "last_color": "#FFFFFF",
+        "last_white": 0.0,
+        "led_on_at_start": false,
+        "macro_devices": [
+          {
+            "name": "Set Logo LEDs",
+            "off_macro": "SET_LOGO_LEDS_OFF",
+            "on_macro": "SET_LOGO_LEDS_ON",
+            "presets": [],
+            "toggle_macro": "",
+            "type": "on_off"
+          },
+          {
+            "name": "Set Nozzle LEDs",
+            "off_macro": "SET_NOZZLE_LEDS_OFF",
+            "on_macro": "SET_NOZZLE_LEDS_ON",
+            "presets": [],
+            "toggle_macro": "",
+            "type": "on_off"
+          }
+        ],
         "selected": [],
+        "startup_brightness": 80,
         "strip": ""
+      },
+      "maintenance": {
+        "meters": {
+          "filter": {
+            "interval_h": 200,
+            "notified": false,
+            "used_h": 0.0
+          },
+          "nozzle": {
+            "interval_h": 500,
+            "notified": false,
+            "used_h": 0.0
+          },
+          "rails": {
+            "interval_h": 300,
+            "notified": false,
+            "used_h": 0.0
+          }
+        },
+        "total_h": 0.0
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -96,6 +186,7 @@
         "turbo_inner": 10.0,
         "turbo_outer": 50.0
       },
+      "printer_name": "Voron 0.2-1596575325 part 6 RELOADED(again)",
       "temp_sensors": {
         "bed": "heater_bed",
         "hotend": "extruder"
@@ -103,6 +194,7 @@
     },
     "show_printer_switcher": false
   },
+  "telemetry_enabled": false,
   "theme": {
     "preset": 0
   }
