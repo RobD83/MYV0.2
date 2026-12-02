@@ -421,7 +421,7 @@
                 },
                 {
                   "col": 2,
-                  "colspan": 2,
+                  "colspan": 4,
                   "enabled": true,
                   "id": "maintenance",
                   "row": 0,
