@@ -351,12 +351,12 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 7,
+                  "col": 6,
                   "colspan": 3,
                   "enabled": true,
                   "id": "speed_flow",
-                  "row": 5,
-                  "rowspan": 2
+                  "row": 4,
+                  "rowspan": 3
                 },
                 {
                   "col": -1,
