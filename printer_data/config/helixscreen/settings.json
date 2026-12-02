@@ -388,7 +388,7 @@
                   "enabled": true,
                   "id": "host_health",
                   "row": 0,
-                  "rowspan": 4
+                  "rowspan": 6
                 },
                 {
                   "col": 6,
