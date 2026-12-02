@@ -397,6 +397,14 @@
                   "id": "z_offset",
                   "row": 0,
                   "rowspan": 3
+                },
+                {
+                  "col": 0,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "maintenance",
+                  "row": 4,
+                  "rowspan": 2
                 }
               ]
             }
