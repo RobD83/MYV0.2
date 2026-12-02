@@ -413,7 +413,7 @@
               "widgets": [
                 {
                   "col": 0,
-                  "colspan": 3,
+                  "colspan": 2,
                   "enabled": true,
                   "id": "network",
                   "row": 0,
