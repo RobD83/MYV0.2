@@ -295,22 +295,22 @@
                   "rowspan": 3
                 },
                 {
-                  "col": 6,
+                  "col": 8,
                   "colspan": 2,
                   "enabled": true,
                   "id": "filament",
-                  "row": 2,
+                  "row": 0,
                   "rowspan": 2
                 },
                 {
-                  "col": 8,
+                  "col": 6,
                   "colspan": 2,
                   "config": {
                     "led": "neopixel stix"
                   },
                   "enabled": true,
                   "id": "led",
-                  "row": 0,
+                  "row": 2,
                   "rowspan": 2
                 },
                 {
