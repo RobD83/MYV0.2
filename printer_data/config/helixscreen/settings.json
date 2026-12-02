@@ -418,6 +418,14 @@
                   "id": "network",
                   "row": 0,
                   "rowspan": 2
+                },
+                {
+                  "col": 2,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "firmware_restart",
+                  "row": 0,
+                  "rowspan": 3
                 }
               ]
             }
