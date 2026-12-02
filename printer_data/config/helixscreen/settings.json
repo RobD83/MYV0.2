@@ -295,11 +295,11 @@
                   "rowspan": 3
                 },
                 {
-                  "col": 8,
+                  "col": 6,
                   "colspan": 2,
                   "enabled": true,
                   "id": "filament",
-                  "row": 0,
+                  "row": 3,
                   "rowspan": 2
                 },
                 {
@@ -314,11 +314,11 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 6,
+                  "col": 8,
                   "colspan": 2,
                   "enabled": true,
                   "id": "chamber_temperature",
-                  "row": 3,
+                  "row": 0,
                   "rowspan": 2
                 },
                 {
