@@ -257,7 +257,7 @@
                   "enabled": true,
                   "id": "printer_image",
                   "row": 0,
-                  "rowspan": 4
+                  "rowspan": 5
                 },
                 {
                   "col": 4,
