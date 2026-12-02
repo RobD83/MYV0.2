@@ -280,7 +280,7 @@
                   "colspan": 2,
                   "enabled": true,
                   "id": "notifications",
-                  "row": 0,
+                  "row": 2,
                   "rowspan": 2
                 },
                 {
@@ -310,7 +310,7 @@
                   },
                   "enabled": true,
                   "id": "led",
-                  "row": 2,
+                  "row": 0,
                   "rowspan": 2
                 },
                 {
