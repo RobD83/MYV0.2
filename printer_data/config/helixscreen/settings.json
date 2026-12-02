@@ -420,7 +420,7 @@
                   "rowspan": 3
                 },
                 {
-                  "col": 4,
+                  "col": 3,
                   "colspan": 4,
                   "enabled": true,
                   "id": "maintenance",
