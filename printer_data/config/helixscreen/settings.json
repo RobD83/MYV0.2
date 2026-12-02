@@ -314,6 +314,14 @@
                   "rowspan": 2
                 },
                 {
+                  "col": 6,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "chamber_temperature",
+                  "row": 3,
+                  "rowspan": 2
+                },
+                {
                   "col": -1,
                   "colspan": 8,
                   "enabled": false,
