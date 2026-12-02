@@ -399,11 +399,11 @@
                   "rowspan": 3
                 },
                 {
-                  "col": 0,
+                  "col": -1,
                   "colspan": 2,
-                  "enabled": true,
+                  "enabled": false,
                   "id": "maintenance",
-                  "row": 4,
+                  "row": -1,
                   "rowspan": 2
                 }
               ]
