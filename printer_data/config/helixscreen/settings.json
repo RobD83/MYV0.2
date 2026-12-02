@@ -420,11 +420,11 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 3,
+                  "col": -1,
                   "colspan": 1,
-                  "enabled": true,
+                  "enabled": false,
                   "id": "firmware_restart",
-                  "row": 3,
+                  "row": -1,
                   "rowspan": 3
                 }
               ]
