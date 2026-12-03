@@ -67,7 +67,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"MED Wrap_Around _Can_small hex_PETG_4h4m.gcode\",\"job_id\":\"000B45\",\"object_height\":94.2,\"start_time\":1796271205.7747047}",
+        "last_occupied": "{\"filename\":\"MED Wrap_Around _Can_small hex_PETG_4h4m.gcode\",\"job_id\":\"000B46\",\"object_height\":94.2,\"start_time\":1796271265.491555}",
         "outlines": "{\"filename\":\"MED Wrap_Around _Can_small hex_PETG_4h4m.gcode\",\"objects\":[[[21.0,21.0],[98.9,21.0],[98.9,99.0],[21.0,99.0]]]}"
       },
       "default_macros": {
@@ -152,7 +152,7 @@
             "temperature_sensor mcu_temp",
             "temperature_fan raspberry_pi"
           ],
-          "timestamp": "2026-12-03T03:35:22Z"
+          "timestamp": "2026-12-03T04:14:22Z"
         },
         "optional": []
       },
@@ -212,20 +212,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 9.740555555551419
+            "used_h": 13.768333333316948
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 9.740555555551419
+            "used_h": 13.768333333316948
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 9.740555555551419
+            "used_h": 13.768333333316948
           }
         },
-        "total_h": 9.740555555551419
+        "total_h": 13.768333333316948
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -456,7 +456,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.4793596863746643
+        "heat_rate": 0.45836275815963745
       },
       "heater_bed": {
         "heat_rate": 2.392380714416504
