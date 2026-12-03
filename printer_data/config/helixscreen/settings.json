@@ -62,7 +62,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"SpeedTestStructure_PETG_19m26s.gcode\",\"job_id\":\"000B39\",\"object_height\":31.88,\"start_time\":1796255655.4509687}",
+        "last_occupied": "{\"filename\":\"SpeedTestStructure_PETG_19m26s.gcode\",\"job_id\":\"000B3A\",\"object_height\":31.88,\"start_time\":1796255907.5536318}",
         "outlines": "{\"filename\":\"SpeedTestStructure_PETG_19m26s.gcode\",\"objects\":[[[5.0,10.0],[115.0,10.0],[115.0,110.0],[5.0,110.0]]]}"
       },
       "default_macros": {
@@ -207,20 +207,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 6.807222222223192
+            "used_h": 6.996944444445444
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 6.807222222223192
+            "used_h": 6.996944444445444
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 6.807222222223192
+            "used_h": 6.996944444445444
           }
         },
-        "total_h": 6.807222222223192
+        "total_h": 6.996944444445444
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -451,7 +451,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.5378552675247192
+        "heat_rate": 0.4553922712802887
       },
       "heater_bed": {
         "heat_rate": 3.855189085006714
