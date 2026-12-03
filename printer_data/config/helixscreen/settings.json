@@ -20,6 +20,11 @@
     "dim_brightness": 30,
     "dim_sec": 600,
     "drm_device": "",
+    "gcode_preview_rate": {
+      "board": "unknown/4c/0bm/480x320/32bpp",
+      "rate": 21.544081956203012,
+      "version": "1.1.1 (334379d)"
+    },
     "gcode_render_mode": 0,
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
