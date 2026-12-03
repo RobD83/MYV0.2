@@ -67,7 +67,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"MED Wrap_Around _Can_small hex_PETG_5h24m.gcode\",\"job_id\":\"000B47\",\"object_height\":94.2,\"start_time\":1796298504.2182305}",
+        "last_occupied": "{\"filename\":\"MED Wrap_Around _Can_small hex_PETG_5h24m.gcode\",\"job_id\":\"000B48\",\"object_height\":94.2,\"start_time\":1796298548.5619965}",
         "outlines": "{\"filename\":\"MED Wrap_Around _Can_small hex_PETG_5h24m.gcode\",\"objects\":[[[21.0,21.0],[98.9,21.0],[98.9,98.9],[21.0,98.9]]]}"
       },
       "default_macros": {
@@ -212,20 +212,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 13.768333333316948
+            "used_h": 19.14361111109848
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 13.768333333316948
+            "used_h": 19.14361111109848
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 13.768333333316948
+            "used_h": 19.14361111109848
           }
         },
-        "total_h": 13.768333333316948
+        "total_h": 19.14361111109848
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -456,10 +456,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.45836275815963745
+        "heat_rate": 0.4208015203475952
       },
       "heater_bed": {
-        "heat_rate": 2.392380714416504
+        "heat_rate": 4.161929130554199
       }
     }
   },
