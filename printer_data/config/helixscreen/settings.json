@@ -67,7 +67,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"MED Wrap_Around _Can_small hex_PETG_5h24m.gcode\",\"job_id\":\"000B4A\",\"object_height\":94.2,\"start_time\":1796356305.8576264}",
+        "last_occupied": "{\"filename\":\"MED Wrap_Around _Can_small hex_PETG_5h24m.gcode\",\"job_id\":\"000B4B\",\"object_height\":94.2,\"start_time\":1796356933.4044795}",
         "outlines": "{\"filename\":\"MED Wrap_Around _Can_small hex_PETG_5h24m.gcode\",\"objects\":[[[21.0,21.0],[98.9,21.0],[98.9,98.9],[21.0,98.9]]]}"
       },
       "default_macros": {
