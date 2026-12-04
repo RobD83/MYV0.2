@@ -67,8 +67,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"MED Wrap_Around _Can_small hex_PETG_4h4m.gcode\",\"job_id\":\"000B49\",\"object_height\":94.2,\"start_time\":1796341044.9379134}",
-        "outlines": "{\"filename\":\"MED Wrap_Around _Can_small hex_PETG_4h4m.gcode\",\"objects\":[[[21.0,21.0],[98.9,21.0],[98.9,99.0],[21.0,99.0]]]}"
+        "last_occupied": "{\"filename\":\"MED Wrap_Around _Can_small hex_PETG_5h24m.gcode\",\"job_id\":\"000B4A\",\"object_height\":94.2,\"start_time\":1796356305.8576264}",
+        "outlines": "{\"filename\":\"MED Wrap_Around _Can_small hex_PETG_5h24m.gcode\",\"objects\":[[[21.0,21.0],[98.9,21.0],[98.9,98.9],[21.0,98.9]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
