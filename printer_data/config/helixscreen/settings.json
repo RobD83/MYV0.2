@@ -28,7 +28,7 @@
     "gcode_render_mode": 0,
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
-    "screensaver_type": "aqua",
+    "screensaver_type": "highfly",
     "sleep_sec": 3600,
     "timezone": "America/Chicago",
     "ui_scale_percent": 125
