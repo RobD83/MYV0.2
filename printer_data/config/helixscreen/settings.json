@@ -30,6 +30,7 @@
     "gpu_blur_blocked": false,
     "screensaver_type": "flipclock",
     "sleep_sec": 3600,
+    "theme": "helixscreen",
     "timezone": "America/Chicago",
     "ui_scale_percent": 125
   },
