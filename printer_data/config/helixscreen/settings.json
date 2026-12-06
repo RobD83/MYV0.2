@@ -13,7 +13,7 @@
       "#1E88E5"
     ]
   },
-  "config_version": 35,
+  "config_version": 36,
   "dark_mode": true,
   "display": {
     "bed_mesh_render_mode": 0,
@@ -152,7 +152,7 @@
             "temperature_sensor mcu_temp",
             "temperature_fan raspberry_pi"
           ],
-          "timestamp": "2026-12-06T18:23:40Z"
+          "timestamp": "2026-12-06T18:26:59Z"
         },
         "optional": []
       },
