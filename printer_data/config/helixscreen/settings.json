@@ -251,11 +251,7 @@
       },
       "panel_widgets": {
         "home": {
-          "default": {
-            "hash": "851fa1926c41c46f",
-            "signature": "tiny|10|8|tiny||ams_is_tool_changer=0,ams_slot_count=0,filament_sensor_count=2,led_controllable=1|table=1"
-          },
-          "grid": "10x8",
+          "grid": "8x6",
           "main_page_index": 0,
           "next_page_id": 3,
           "pages": [
@@ -264,14 +260,14 @@
               "widgets": [
                 {
                   "col": 0,
-                  "colspan": 4,
+                  "colspan": 3,
                   "enabled": true,
                   "id": "printer_image",
                   "row": 0,
                   "rowspan": 5
                 },
                 {
-                  "col": 4,
+                  "col": 3,
                   "colspan": 2,
                   "enabled": true,
                   "id": "temperature",
@@ -279,7 +275,7 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 4,
+                  "col": 3,
                   "colspan": 2,
                   "enabled": true,
                   "id": "fan_stack",
@@ -296,25 +292,25 @@
                 },
                 {
                   "col": 0,
-                  "colspan": 10,
+                  "colspan": 8,
                   "config": {
                     "layout_style": "detailed"
                   },
                   "enabled": true,
                   "id": "print_status",
                   "row": 5,
-                  "rowspan": 3
+                  "rowspan": 1
                 },
                 {
-                  "col": 6,
-                  "colspan": 2,
+                  "col": 5,
+                  "colspan": 1,
                   "enabled": true,
                   "id": "filament",
                   "row": 3,
                   "rowspan": 2
                 },
                 {
-                  "col": 8,
+                  "col": 6,
                   "colspan": 2,
                   "config": {
                     "led": "neopixel stix"
@@ -325,7 +321,7 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 8,
+                  "col": 6,
                   "colspan": 2,
                   "enabled": true,
                   "id": "chamber_temperature",
@@ -341,8 +337,8 @@
                   "rowspan": 4
                 },
                 {
-                  "col": 6,
-                  "colspan": 2,
+                  "col": 5,
+                  "colspan": 1,
                   "enabled": true,
                   "id": "bed_temperature",
                   "row": 0,
@@ -362,11 +358,11 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 6,
-                  "colspan": 4,
+                  "col": 5,
+                  "colspan": 3,
                   "enabled": true,
                   "id": "speed_flow",
-                  "row": 4,
+                  "row": 3,
                   "rowspan": 3
                 },
                 {
@@ -395,19 +391,19 @@
                 },
                 {
                   "col": 1,
-                  "colspan": 5,
+                  "colspan": 4,
                   "enabled": true,
                   "id": "host_health",
                   "row": 0,
-                  "rowspan": 6
+                  "rowspan": 5
                 },
                 {
-                  "col": 6,
-                  "colspan": 4,
+                  "col": 5,
+                  "colspan": 3,
                   "enabled": true,
                   "id": "z_offset",
                   "row": 0,
-                  "rowspan": 4
+                  "rowspan": 3
                 }
               ]
             },
@@ -431,16 +427,209 @@
                   "rowspan": 3
                 },
                 {
-                  "col": 6,
-                  "colspan": 4,
+                  "col": 5,
+                  "colspan": 3,
                   "enabled": true,
                   "id": "maintenance",
                   "row": 0,
-                  "rowspan": 4
+                  "rowspan": 3
                 }
               ]
             }
-          ]
+          ],
+          "parked_grids": {
+            "10x8": {
+              "default": {
+                "hash": "851fa1926c41c46f",
+                "signature": "tiny|10|8|tiny||ams_is_tool_changer=0,ams_slot_count=0,filament_sensor_count=2,led_controllable=1|table=1"
+              },
+              "main_page_index": 0,
+              "next_page_id": 3,
+              "pages": [
+                {
+                  "id": "main",
+                  "widgets": [
+                    {
+                      "col": 0,
+                      "colspan": 4,
+                      "enabled": true,
+                      "id": "printer_image",
+                      "row": 0,
+                      "rowspan": 5
+                    },
+                    {
+                      "col": 4,
+                      "colspan": 2,
+                      "enabled": true,
+                      "id": "temperature",
+                      "row": 0,
+                      "rowspan": 2
+                    },
+                    {
+                      "col": 4,
+                      "colspan": 2,
+                      "enabled": true,
+                      "id": "fan_stack",
+                      "row": 2,
+                      "rowspan": 2
+                    },
+                    {
+                      "col": -1,
+                      "colspan": 2,
+                      "enabled": false,
+                      "id": "notifications",
+                      "row": -1,
+                      "rowspan": 2
+                    },
+                    {
+                      "col": 0,
+                      "colspan": 10,
+                      "config": {
+                        "layout_style": "detailed"
+                      },
+                      "enabled": true,
+                      "id": "print_status",
+                      "row": 5,
+                      "rowspan": 3
+                    },
+                    {
+                      "col": 6,
+                      "colspan": 2,
+                      "enabled": true,
+                      "id": "filament",
+                      "row": 3,
+                      "rowspan": 2
+                    },
+                    {
+                      "col": 8,
+                      "colspan": 2,
+                      "config": {
+                        "led": "neopixel stix"
+                      },
+                      "enabled": true,
+                      "id": "led",
+                      "row": 2,
+                      "rowspan": 2
+                    },
+                    {
+                      "col": 8,
+                      "colspan": 2,
+                      "enabled": true,
+                      "id": "chamber_temperature",
+                      "row": 0,
+                      "rowspan": 2
+                    },
+                    {
+                      "col": -1,
+                      "colspan": 8,
+                      "enabled": false,
+                      "id": "tips",
+                      "row": -1,
+                      "rowspan": 4
+                    },
+                    {
+                      "col": 6,
+                      "colspan": 2,
+                      "enabled": true,
+                      "id": "bed_temperature",
+                      "row": 0,
+                      "rowspan": 2
+                    }
+                  ]
+                },
+                {
+                  "id": "page_1",
+                  "widgets": [
+                    {
+                      "col": -1,
+                      "colspan": 4,
+                      "enabled": false,
+                      "id": "clog_detection",
+                      "row": -1,
+                      "rowspan": 2
+                    },
+                    {
+                      "col": 6,
+                      "colspan": 4,
+                      "enabled": true,
+                      "id": "speed_flow",
+                      "row": 4,
+                      "rowspan": 3
+                    },
+                    {
+                      "col": -1,
+                      "colspan": 4,
+                      "enabled": false,
+                      "id": "job_queue",
+                      "row": -1,
+                      "rowspan": 4
+                    },
+                    {
+                      "col": -1,
+                      "colspan": 4,
+                      "enabled": false,
+                      "id": "control_buttons",
+                      "row": -1,
+                      "rowspan": 2
+                    },
+                    {
+                      "col": -1,
+                      "colspan": 2,
+                      "enabled": false,
+                      "id": "macros",
+                      "row": -1,
+                      "rowspan": 3
+                    },
+                    {
+                      "col": 1,
+                      "colspan": 5,
+                      "enabled": true,
+                      "id": "host_health",
+                      "row": 0,
+                      "rowspan": 6
+                    },
+                    {
+                      "col": 6,
+                      "colspan": 4,
+                      "enabled": true,
+                      "id": "z_offset",
+                      "row": 0,
+                      "rowspan": 4
+                    }
+                  ]
+                },
+                {
+                  "id": "page_2",
+                  "widgets": [
+                    {
+                      "col": 0,
+                      "colspan": 2,
+                      "enabled": true,
+                      "id": "network",
+                      "row": 0,
+                      "rowspan": 2
+                    },
+                    {
+                      "col": -1,
+                      "colspan": 1,
+                      "enabled": false,
+                      "id": "firmware_restart",
+                      "row": -1,
+                      "rowspan": 3
+                    },
+                    {
+                      "col": 6,
+                      "colspan": 4,
+                      "enabled": true,
+                      "id": "maintenance",
+                      "row": 0,
+                      "rowspan": 4
+                    }
+                  ]
+                }
+              ]
+            }
+          }
         }
       },
       "printer_name": "Voron 0.2-1596575325 part 6 RELOADED(again)",
