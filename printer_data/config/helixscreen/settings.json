@@ -87,7 +87,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"wrap around can reprints/PETG Big Inner Wrap_Around _PETG_5h26m.gcode\",\"job_id\":\"000B59\",\"object_height\":115.0,\"start_time\":1796634690.8058531}",
+        "last_occupied": "{\"filename\":\"wrap around can reprints/PETG Big Inner Wrap_Around _PETG_5h26m.gcode\",\"job_id\":\"000B5A\",\"object_height\":115.0,\"start_time\":1796685541.2664433}",
         "outlines": "{\"filename\":\"wrap around can reprints/PETG Big Inner Wrap_Around _PETG_5h26m.gcode\",\"objects\":[[[12.0,12.1],[108.0,12.1],[108.0,107.9],[12.0,107.9]]]}"
       },
       "default_macros": {
