@@ -87,7 +87,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Wrap_Around 12+12_Hexagons_PETG_5h39m.gcode\",\"job_id\":\"000B57\",\"object_height\":115.0,\"start_time\":1796610504.5980484}",
+        "last_occupied": "{\"filename\":\"Wrap_Around 12+12_Hexagons_PETG_5h39m.gcode\",\"job_id\":\"000B58\",\"object_height\":115.0,\"start_time\":1796610613.742103}",
         "outlines": "{\"filename\":\"Wrap_Around 12+12_Hexagons_PETG_5h39m.gcode\",\"objects\":[[[12.0,12.0],[108.0,12.0],[108.0,108.0],[12.0,108.0]]]}"
       },
       "default_macros": {
@@ -232,20 +232,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 35.07750000000144
+            "used_h": 40.71361111105937
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 35.07750000000144
+            "used_h": 40.71361111105937
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 35.07750000000144
+            "used_h": 40.71361111105937
           }
         },
-        "total_h": 35.07750000000144
+        "total_h": 40.71361111105937
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -665,7 +665,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.43663784861564636
+        "heat_rate": 0.4356899559497833
       },
       "heater_bed": {
         "heat_rate": 4.161929130554199
