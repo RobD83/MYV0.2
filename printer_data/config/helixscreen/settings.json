@@ -29,7 +29,7 @@
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
     "screensaver_type": "flipclock",
-    "sleep_sec": 3600,
+    "sleep_sec": 0,
     "theme": "helixscreen",
     "timezone": "America/Chicago",
     "ui_scale_percent": 125
@@ -87,7 +87,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"wrap around can reprints/PETG Big Outer Wrap_Around_PETG_5h39m.gcode\",\"job_id\":\"000B54\",\"object_height\":115.0,\"start_time\":1796586730.4175696}",
+        "last_occupied": "{\"filename\":\"wrap around can reprints/PETG Big Outer Wrap_Around_PETG_5h39m.gcode\",\"job_id\":\"000B55\",\"object_height\":115.0,\"start_time\":1796587161.3855898}",
         "outlines": "{\"filename\":\"wrap around can reprints/PETG Big Outer Wrap_Around_PETG_5h39m.gcode\",\"objects\":[[[12.0,12.0],[108.0,12.0],[108.0,108.0],[12.0,108.0]]]}"
       },
       "default_macros": {
@@ -232,20 +232,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 29.383611111132822
+            "used_h": 35.01972222222421
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 29.383611111132822
+            "used_h": 35.01972222222421
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 29.383611111132822
+            "used_h": 35.01972222222421
           }
         },
-        "total_h": 29.383611111132822
+        "total_h": 35.01972222222421
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -665,7 +665,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.43685182929039
+        "heat_rate": 0.43663784861564636
       },
       "heater_bed": {
         "heat_rate": 4.161929130554199
