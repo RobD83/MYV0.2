@@ -87,7 +87,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"wrap around can reprints/PETG Big Inner Wrap_Around _PETG_5h26m.gcode\",\"job_id\":\"000B5A\",\"object_height\":115.0,\"start_time\":1796685541.2664433}",
+        "last_occupied": "{\"filename\":\"wrap around can reprints/PETG Big Inner Wrap_Around _PETG_5h26m.gcode\",\"job_id\":\"000B5B\",\"object_height\":115.0,\"start_time\":1796685619.5320373}",
         "outlines": "{\"filename\":\"wrap around can reprints/PETG Big Inner Wrap_Around _PETG_5h26m.gcode\",\"objects\":[[[12.0,12.1],[108.0,12.1],[108.0,107.9],[12.0,107.9]]]}"
       },
       "default_macros": {
@@ -232,20 +232,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 46.06583333323109
+            "used_h": 47.854999999880874
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 46.06583333323109
+            "used_h": 47.854999999880874
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 46.06583333323109
+            "used_h": 47.854999999880874
           }
         },
-        "total_h": 46.06583333323109
+        "total_h": 47.854999999880874
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -665,7 +665,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.4004446268081665
+        "heat_rate": 0.4515531063079834
       },
       "heater_bed": {
         "heat_rate": 4.200668811798096
