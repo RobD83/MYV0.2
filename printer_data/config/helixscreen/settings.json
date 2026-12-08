@@ -87,8 +87,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"wrap around can reprints/PETG Big Inner Wrap_Around _PETG_5h26m.gcode\",\"job_id\":\"000B5E\",\"object_height\":115.0,\"start_time\":1796692384.4998121}",
-        "outlines": "{\"filename\":\"wrap around can reprints/PETG Big Inner Wrap_Around _PETG_5h26m.gcode\",\"objects\":[[[12.0,12.1],[108.0,12.1],[108.0,107.9],[12.0,107.9]]]}"
+        "last_occupied": "{\"filename\":\"wrap around can reprints/ASA Big Outer Wrap_Around _ASA_5h26m.gcode\",\"job_id\":\"000B5F\",\"object_height\":115.0,\"start_time\":1796731589.148366}",
+        "outlines": "{\"filename\":\"wrap around can reprints/ASA Big Outer Wrap_Around _ASA_5h26m.gcode\",\"objects\":[[[12.0,12.0],[108.0,12.0],[108.0,108.0],[12.0,108.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
