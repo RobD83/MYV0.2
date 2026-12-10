@@ -87,8 +87,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"MED Wrap_Around _Can_small hex_ABS_4h0m.gcode\",\"job_id\":\"000B67\",\"object_height\":94.2,\"start_time\":1796883931.8982484}",
-        "outlines": "{\"filename\":\"MED Wrap_Around _Can_small hex_ABS_4h0m.gcode\",\"objects\":[[[21.0,21.0],[98.9,21.0],[98.9,99.0],[21.0,99.0]]]}"
+        "last_occupied": "{\"filename\":\"MED Wrap_Around _Can_small hex_ABS_5h21m.gcode\",\"job_id\":\"000B68\",\"object_height\":94.2,\"start_time\":1796904156.7402005}",
+        "outlines": "{\"filename\":\"MED Wrap_Around _Can_small hex_ABS_5h21m.gcode\",\"objects\":[[[21.0,21.0],[98.9,21.0],[98.9,98.9],[21.0,98.9]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -232,20 +232,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 80.17972222221195
+            "used_h": 86.87166666676443
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 80.17972222221195
+            "used_h": 86.87166666676443
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 80.17972222221195
+            "used_h": 86.87166666676443
           }
         },
-        "total_h": 80.17972222221195
+        "total_h": 86.87166666676443
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -665,10 +665,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.44374075531959534
+        "heat_rate": 0.4357025921344757
       },
       "heater_bed": {
-        "heat_rate": 14.395615577697754
+        "heat_rate": 15.498418807983398
       }
     }
   },
