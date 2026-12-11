@@ -87,7 +87,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"outside-snappable-ornament-large_ABS_2h25m.gcode\",\"job_id\":\"000B6B\",\"object_height\":66.8,\"start_time\":1796986260.7887628}",
+        "last_occupied": "{\"filename\":\"outside-snappable-ornament-large_ABS_2h25m.gcode\",\"job_id\":\"000B6C\",\"object_height\":66.8,\"start_time\":1796986744.3323796}",
         "outlines": "{\"filename\":\"outside-snappable-ornament-large_ABS_2h25m.gcode\",\"objects\":[[[22.5,22.5],[97.5,22.5],[97.5,97.5],[22.5,97.5]]]}"
       },
       "default_macros": {
