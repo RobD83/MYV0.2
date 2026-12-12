@@ -87,7 +87,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"outside-snappable-ornament-large_ABS_2h25m.gcode\",\"job_id\":\"000B6D\",\"object_height\":66.8,\"start_time\":1796986886.0805247}",
+        "last_occupied": "{\"filename\":\"magic-gift_PETG_2h13m.gcode\",\"job_id\":\"000B6E\",\"object_height\":65.0,\"start_time\":1797057422.8425715}",
         "outlines": "{\"filename\":\"outside-snappable-ornament-large_ABS_2h25m.gcode\",\"objects\":[[[22.5,22.5],[97.5,22.5],[97.5,97.5],[22.5,97.5]]]}"
       },
       "default_macros": {
@@ -172,7 +172,7 @@
             "temperature_sensor mcu_temp",
             "temperature_fan raspberry_pi"
           ],
-          "timestamp": "2026-12-11T19:24:09Z"
+          "timestamp": "2026-12-12T06:18:01Z"
         },
         "optional": []
       },
