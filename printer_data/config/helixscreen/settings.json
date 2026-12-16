@@ -87,8 +87,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"magic-gift_PETG_2h13m.gcode\",\"job_id\":\"000B70\",\"object_height\":65.0,\"start_time\":1797389076.8830457}",
-        "outlines": "{\"filename\":\"magic-gift_PETG_2h13m.gcode\",\"objects\":[[[14.9,60.0],[15.0,59.2],[15.5,58.6],[58.6,15.5],[59.2,15.0],[60.0,14.9],[60.8,15.0],[61.4,15.5],[104.5,58.6],[105.0,59.2],[105.1,60.0],[105.0,60.8],[104.5,61.4],[61.4,104.5],[60.8,105.0],[60.0,105.1],[59.2,105.0],[58.6,104.5],[15.5,61.4],[15.0,60.8],[14.9,60.0]]]}"
+        "last_occupied": "{\"filename\":\"magic-gift_PETG_26m49s.gcode\",\"job_id\":\"000B71\",\"object_height\":20.75,\"start_time\":1797402184.8138847}",
+        "outlines": "{\"filename\":\"magic-gift_PETG_26m49s.gcode\",\"objects\":[[[26.5,28.5],[26.7,27.7],[27.1,27.1],[27.7,26.7],[28.5,26.5],[91.5,26.5],[92.3,26.7],[92.9,27.1],[93.3,27.7],[93.5,28.5],[93.5,91.5],[93.3,92.3],[92.9,92.9],[92.3,93.3],[91.5,93.5],[28.5,93.5],[27.7,93.3],[27.1,92.9],[26.7,92.3],[26.5,91.5],[26.5,28.5]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -233,20 +233,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 97.23555555582062
+            "used_h": 98.08916666694552
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 97.23555555582062
+            "used_h": 98.08916666694552
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 97.23555555582062
+            "used_h": 98.08916666694552
           }
         },
-        "total_h": 97.23555555582062
+        "total_h": 98.08916666694552
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -666,7 +666,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.39534807205200195
+        "heat_rate": 0.43908870220184326
       },
       "heater_bed": {
         "heat_rate": 4.531307220458984
