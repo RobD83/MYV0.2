@@ -92,7 +92,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"magic-gift_PETG_20m2s.gcode\",\"job_id\":\"000B7D\",\"object_height\":20.0,\"start_time\":1797576399.8414936}",
+        "last_occupied": "{\"filename\":\"magic-gift_PETG_20m2s.gcode\",\"job_id\":\"000B7E\",\"object_height\":20.0,\"start_time\":1797576571.4487746}",
         "outlines": "{\"filename\":\"magic-gift_PETG_20m2s.gcode\",\"objects\":[[[25.5,28.0],[25.7,27.3],[26.1,26.6],[26.8,26.2],[27.5,26.0],[92.5,26.0],[93.2,26.2],[93.9,26.6],[94.3,27.3],[94.5,28.0],[93.5,92.0],[93.4,92.8],[92.9,93.4],[92.3,93.9],[91.5,94.0],[70.0,94.0],[28.5,94.0],[27.7,93.9],[27.1,93.4],[26.6,92.8],[26.5,92.0],[25.5,28.0]]]}"
       },
       "default_macros": {
