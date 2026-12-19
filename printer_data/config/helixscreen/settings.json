@@ -149,7 +149,9 @@
           "fan",
           "heater_fan hotend_fan",
           "neopixel stix",
-          "filament_switch_sensor filament_switch"
+          "filament_switch_sensor filament_switch",
+          "controller_fan MCU_fan",
+          "temperature_fan raspberry_pi"
         ],
         "last_snapshot": {
           "fans": [
