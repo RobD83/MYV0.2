@@ -180,7 +180,9 @@
           ],
           "timestamp": "2026-12-18T18:06:06Z"
         },
-        "optional": []
+        "optional": [
+          "fan_generic Nevermore"
+        ]
       },
       "heaters": {
         "bed": "heater_bed",
