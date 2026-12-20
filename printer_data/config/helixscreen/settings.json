@@ -92,8 +92,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"vfa_PETG_27m36s.gcode\",\"job_id\":\"000B85\",\"object_height\":39.0,\"start_time\":1797736002.4546826}",
-        "outlines": "{\"filename\":\"vfa_PETG_27m36s.gcode\",\"objects\":[[[6.4,35.7],[6.6,35.4],[53.7,6.2],[58.2,6.2],[113.6,63.4],[97.1,104.2],[96.9,104.3],[28.1,113.8],[27.8,113.7],[6.4,35.7]]]}"
+        "last_occupied": "{\"filename\":\"vfa_PETG_27m36s.gcode\",\"job_id\":\"000B86\",\"object_height\":39.0,\"start_time\":1797736538.3253047}",
+        "outlines": "{\"filename\":\"vfa_PETG_27m36s.gcode\",\"objects\":[[[6.4,32.9],[6.6,32.6],[53.7,3.4],[58.2,3.4],[113.6,60.6],[97.1,101.3],[96.9,101.5],[28.1,111.0],[27.8,110.9],[6.4,32.9]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -243,20 +243,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 100.55083333365192
+            "used_h": 101.01694444477056
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 100.55083333365192
+            "used_h": 101.01694444477056
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 100.55083333365192
+            "used_h": 101.01694444477056
           }
         },
-        "total_h": 100.55083333365192
+        "total_h": 101.01694444477056
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -676,7 +676,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.47732338309288025
+        "heat_rate": 0.4824102222919464
       },
       "heater_bed": {
         "heat_rate": 4.531307220458984
