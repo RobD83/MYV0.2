@@ -92,7 +92,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"vfa_PETG_27m36s.gcode\",\"job_id\":\"000B84\",\"object_height\":39.0,\"start_time\":1797735557.498063}",
+        "last_occupied": "{\"filename\":\"vfa_PETG_27m36s.gcode\",\"job_id\":\"000B85\",\"object_height\":39.0,\"start_time\":1797736002.4546826}",
         "outlines": "{\"filename\":\"vfa_PETG_27m36s.gcode\",\"objects\":[[[6.4,35.7],[6.6,35.4],[53.7,6.2],[58.2,6.2],[113.6,63.4],[97.1,104.2],[96.9,104.3],[28.1,113.8],[27.8,113.7],[6.4,35.7]]]}"
       },
       "default_macros": {
@@ -243,20 +243,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 100.53611111142946
+            "used_h": 100.55083333365192
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 100.53611111142946
+            "used_h": 100.55083333365192
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 100.53611111142946
+            "used_h": 100.55083333365192
           }
         },
-        "total_h": 100.53611111142946
+        "total_h": 100.55083333365192
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
