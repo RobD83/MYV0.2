@@ -22,7 +22,7 @@
     "drm_device": "",
     "gcode_3d_rate": {
       "board": "unknown/4c/0bm/480x320/32bpp",
-      "rate": 4800.806640625,
+      "rate": 1181.216796875,
       "version": "1.1.4 (fc308b7)"
     },
     "gcode_preview_rate": {
