@@ -193,7 +193,7 @@
             "temperature_sensor mcu_temp",
             "temperature_fan raspberry_pi"
           ],
-          "timestamp": "2026-12-20T23:17:19Z"
+          "timestamp": "2026-12-22T23:15:58Z"
         },
         "optional": [
           "fan_generic Nevermore"
