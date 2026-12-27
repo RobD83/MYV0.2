@@ -449,7 +449,7 @@
               "id": "page_2",
               "widgets": [
                 {
-                  "col": 0,
+                  "col": 2,
                   "colspan": 2,
                   "enabled": true,
                   "id": "network",
@@ -471,6 +471,14 @@
                   "id": "maintenance",
                   "row": 0,
                   "rowspan": 3
+                },
+                {
+                  "col": 0,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "shutdown",
+                  "row": 0,
+                  "rowspan": 2
                 }
               ]
             }
