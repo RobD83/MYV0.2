@@ -105,8 +105,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"case_top_ASA_1h35m.gcode\",\"job_id\":\"000B8C\",\"object_height\":8.4,\"start_time\":1798344513.6940267}",
-        "outlines": "{\"filename\":\"Cube_ASA_4m11s.gcode\",\"objects\":[[[45.0,45.0],[75.0,45.0],[75.0,75.0],[45.0,75.0],[45.0,45.0]]]}"
+        "last_occupied": "{\"filename\":\"temperature_tower_ASA_1h14m.gcode\",\"job_id\":\"000B8D\",\"object_height\":114.6,\"start_time\":1798415969.816702}",
+        "outlines": "{\"filename\":\"temperature_tower_ASA_1h14m.gcode\",\"objects\":[[[31.6,53.6],[83.7,53.7],[85.1,54.1],[86.4,54.8],[87.4,55.7],[88.3,57.1],[88.4,62.8],[87.4,64.3],[86.2,65.3],[84.7,66.0],[83.1,66.4],[31.6,66.4],[31.6,53.6]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
