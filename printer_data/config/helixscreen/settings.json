@@ -27,8 +27,8 @@
     },
     "gcode_preview_rate": {
       "board": "unknown/4c/0bm/480x320/32bpp",
-      "rate": 20.836484051881662,
-      "version": "1.1.2 (c778a89)"
+      "rate": 22.33979934654248,
+      "version": "1.1.6 (0cae726)"
     },
     "gcode_render_mode": 0,
     "gpu_3d_blocked": false,
